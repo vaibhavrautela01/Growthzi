@@ -1,0 +1,58 @@
+.growthzi6-header {
+  margin-top: 40px;
+  line-height: 1.1;
+  padding: 125px;
+}
+
+
+.growthzi6-header h3 span {
+  font-size: clamp(1rem, 2vw, 1.6rem);
+  font-weight: 400;
+}
+
+
+.growthzi6-header h1 span {
+  display: block;
+  font-weight: 900;
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  letter-spacing: -1px;
+}
+
+
+.growthzi6-header h6 span {
+  font-size: clamp(0.9rem, 2vw, 1.3rem);
+  font-weight: 300;
+  display: block;
+  margin-top: 10px;
+}
+
+.growthzi6-header-button-talk{
+    margin-top: 30px;
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.growthzi6-header-button-work{
+   margin-top: 30px;
+   margin-left: 15px;
+    background-color: rgb(244, 231, 207); 
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.growthzi6-header-below-text{
+  display: flex;
+  gap: 20px;
+  align-items: center;  
+  margin-left: 80px;
+}
+
+.growthzi6-header-footer-logo {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  object-fit: cover;
+  
+}

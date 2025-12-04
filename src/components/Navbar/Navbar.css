@@ -1,0 +1,145 @@
+.growthzi6-navbar {
+  position: absolute; 
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding-left: 28px;
+
+  display: flex;
+  height: 60px;
+  align-items: center;
+  justify-content: space-between; 
+
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  z-index: 1000;
+  background: transparent;
+  border-bottom: 2px solid grey;
+}
+
+.growthzi6-navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.growthzi6-navbar-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.growthzi6-mobile-footer {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.growthzi6-slider-footer-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.growthzi6-navbar-brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+}
+
+.growthzi6-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.growthzi6-navbar-cta {
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  border: none;
+  color: black;
+  background: transparent;
+}
+
+.growthzi6-navbar-hamburger {
+  width: 26px;
+  height: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  background-color: black;
+  padding: 25px 30px;
+}
+
+.growthzi6-navbar-hamburger span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+@media (max-width: 768px) {
+  .growthzi6-navbar-cta {
+    display: none;
+  }
+}
+
+.growthzi6-mobile-menu {
+  position: fixed;
+  top: 0px;
+  right: 0;
+  width: 350px;
+  height: 100vh;
+  background: black;
+  padding: 150px 20px 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  transition: right 0.3s ease;
+  z-index: 9999;
+}
+
+.growthzi6-mobile-menu--open {
+  display: none;
+}
+
+.growthzi6-mobile-menu a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid rgb(63, 62, 62);
+}
+
+.growthzi6-mobile-menu-cross {
+  align-self: flex-end;
+  cursor: pointer;
+  padding: 20px 33px;
+  background-color: rgb(228, 168, 57);
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  border-radius: 0 0 0 8px;
+}
+
+.growthzi6-menu-cross-logo {
+  width: 30px;
+  height: 30px;
+}
